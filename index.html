@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Irfan Agung | Portfolio </title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="mainHeader">
+  <div class="nav-container">
+    <div class="logo" id="logoHome">
+      <i class="fas fa-code"></i> irfanagung
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><button class="nav-btn" data-section="beranda"><i class="fas fa-home"></i> Beranda</button></li>
+      <li><button class="nav-btn" data-section="tentang"><i class="fas fa-user-astronaut"></i> Tentang Saya</button></li>
+      <li><button class="nav-btn" data-section="project"><i class="fas fa-laptop-code"></i> Project</button></li>
+      <li><button class="nav-btn" data-section="pendidikan"><i class="fas fa-graduation-cap"></i> Pendidikan</button></li>
+      <li><button class="nav-btn" data-section="pengalaman"><i class="fas fa-briefcase"></i> Pengalaman</button></li>
+      <li><button class="nav-btn" data-section="blog"><i class="fas fa-blog"></i> Blog</button></li>
+      <li><button class="nav-btn" data-section="kontak"><i class="fas fa-envelope"></i> Kontak</button></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+   <!-- 1. Beranda - Hero Section dengan Gambar -->
+<section id="beranda">
+  <div class="hero-wrapper">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-hand-peace"></i> Halo Semua 
+      </div>
+      <h1 class="hero-title">
+        Saya <span class="highlight">Irfan Agung Syaputra</span>
+      </h1>
+      <div class="hero-subtitle">
+        <i class="fas fa-code"></i> Informatics Student <span class="company">Engineering & IT Enthusiast</span>
+      </div>
+      <p class="hero-description">
+        Mahasiswa Informatika dengan latar belakang Teknik Instalasi Listrik. Berfokus pada pengembangan perangkat lunak, pengelolaan database, dan integrasi teknologi untuk solusi industri.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn-primary" id="contactHeroBtn">
+          <i class="fas fa-paper-plane"></i> Hubungi Saya
+        </button>
+        <button class="btn-outline" id="projectHeroBtn">
+          <i class="fas fa-eye"></i> Lihat Proyek
+        </button>
+      </div>
+      
+      <div class="hero-social">
+  <span class="social-label">Follow me :</span>
+   <!-- <a href="https://github.com/IrfanAgung-web" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <i class="fab fa-github"></i>
+  </a>  -->
+  <a href="https://www.linkedin.com/in/irfan-agung-2727b537b/" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="https://www.instagram.com/irfnagung_" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <!-- EMAIL -->
+  <a href="mailto:agungirfan57@gmail.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <i class="fas fa-envelope"></i>
+  </a>
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/6285284098550" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+    </div>
+    <div class="hero-image">
+      <!-- GANTI SRC GAMBAR DI SINI MANUAL -->
+      <img src="profil.jpeg" alt="Irfan Agung Syaputra" id="profileImage">
+      <div class="image-glow"></div>
+      <div class="floating-card card-1">
+        <i class="fas fa-laptop-code"></i>
+        <span>HTML</span>
+      </div>
+      <div class="floating-card card-2">
+        <i class="fab fa-js"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="floating-card card-3">
+        <i class="fas fa-database"></i>
+        <span>Database</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- 2. Tentang Saya -->
+  <section id="tentang">
+    <div class="section-title">📖 Tentang Saya</div>
+    <div class="card-grid">
+      <div class="card">
+        <i class="fas fa-heart" style="font-size: 2rem; color:#3b82f6;"></i>
+        <h3 style="margin: 0.7rem 0;">Passion</h3>
+        <p>Mengembangkan aplikasi web interaktif, sistem basis data, serta mengintegrasikan pemrograman perangkat lunak dengan sistem perangkat keras (hardware). </p>
+      </div>
+      <div class="card">
+        <i class="fas fa-chalkboard-user" style="font-size: 2rem; color:#3b82f6;"></i>
+        <h3 style="margin: 0.7rem 0;">Development</h3>
+        <p>Senang mengeksplorasi teknologi baru, mulai dari instalasi kelistrikan, logika perangkat keras, hingga pengembangan web modern (HTML, PHP, JS). </p>
+      </div>
+      <div class="card">
+        <i class="fas fa-globe" style="font-size: 2rem; color:#3b82f6;"></i>
+        <h3 style="margin: 0.7rem 0;">Visi</h3>
+        <p>Menjadi profesional IT yang mampu menghadirkan solusi digital inovatif guna mempermudah sistem kerja teknis dan operasional industri. </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Project -->
+<section id="project">
+  <div class="section-title">🚀 Project Saya</div>
+  <div class="section-sub">Beberapa project yang telah saya kerjakan</div>
+  
+  <div class="project-grid">
+    <!-- Project 1 - Sistem Point of Sales Kasir -->
+    <div class="project-card">
+      <div class="project-image-wrapper">
+        <a href="https://irfanagung-web.github.io/cuaca/" target="_blank" rel="noopener noreferrer">
+          <img src="api.png" alt="irfan" class="project-img">
+        </a>
+      </div>
+      <div class="project-info">
+        <h3>Aplikasi Informasi Cuaca Real-Time</h3>
+        <p>Aplikasi web yang mengonsumsi REST API pihak ketiga (OpenWeatherMap) untuk menampilkan data cuaca, kualitas udara, dan lokasi geografis suatu kota secara real-time. Menerapkan asynchronous fetching, parallel API calls, dan visualisasi data interaktif menggunakan Chart.js.</p>
+        <a href="https://irfanagung-web.github.io/cuaca/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Lihat Disini <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Project 2 - Sistem Kontrol Pemakaian Bahan Detailing -->
+    <div class="project-card">
+      <div class="project-image-wrapper">
+        <a href="https://penjualan-elektronik.freedev.app/index.php" target="_blank" rel="noopener noreferrer">
+          <img src="project2.jpeg" alt="Sistem Kontrol Pemakaian Bahan Detailing" class="project-img">
+        </a>
+      </div>
+      <div class="project-info">
+        <h3>E-Store: Sistem Informasi Penjualan Perangkat Elektronik</h3>
+        <p>Aplikasi e-commerce berbasis web yang dirancang khusus untuk simulasi penjualan perangkat keras elektronik dan gaming. Sistem ini dilengkapi dengan fitur katalog produk interaktif, manajemen keranjang belanja, hingga sistem checkout dengan modul konfirmasi pembayaran (Transfer Bank, E-Wallet, dan QR Code) yang responsif demi memberikan pengalaman belanja online yang aman dan mudah  </p>
+        <a href="https://penjualan-elektronik.freedev.app/index.php" target="_blank" rel="noopener noreferrer" class="project-link">
+          Lihat Disini <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- 4. Pendidikan -->
+   <section id="pendidikan">
+  <div class="section-title">🎓 Pendidikan & Bootcamp</div>
+  <div class="section-sub">Riwayat Pendidikan & Bootcamp</div>
+  <p class="pendidikan-desc">Pernah dan sedang belajar pada program dan universitas berikut</p>
+  
+  <div class="pendidikan-grid">
+
+    <div class="pendidikan-card">
+      <div class="pendidikan-image-wrapper">
+        <a href="https://smkind-mm2100.sch.id/" target="_blank" rel="noopener noreferrer">
+          <img src="smk.png" alt="SMK Mitra Industri MM2100" class="pendidikan-img">
+        </a>
+      </div>
+      <div class="pendidikan-info">
+        <h3>SMK Mitra Industri MM2100</h3>
+        <p>Teknik Instalasi Tenaga Listrik</p>
+        <span class="pendidikan-year">2020 - 2023</span>
+        <a href="https://smkind-mm2100.sch.id/" target="_blank" rel="noopener noreferrer" class="pendidikan-link">
+          Kunjungi Situs <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="pendidikan-card">
+      <div class="pendidikan-image-wrapper">
+        <a href="https://ubharajaya.ac.id/" target="_blank" rel="noopener noreferrer">
+          <img src="ubj.png" alt="Universitas Bhayangkara" class="pendidikan-img">
+        </a>
+      </div>
+      <div class="pendidikan-info">
+        <h3>Universitas Bhayangkara</h3>
+        <p>S1 Informatika</p>
+        <span class="pendidikan-year">2024 - Sekarang</span>
+        <a href="https://ubharajaya.ac.id/" target="_blank" rel="noopener noreferrer" class="pendidikan-link">
+          Kunjungi Situs <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="pendidikan-card">
+      <div class="pendidikan-image-wrapper">
+        <a href="https://ubharajaya.ac.id/ukm-gdsc-ubhara-jaya-wadah-pengembangan-diri-mahasiswa-di-bidang-teknologi-google/" target="_blank" rel="noopener noreferrer">
+          <img src="dsc.jpg" alt="GDSC Ubhara Jaya" class="pendidikan-img">
+        </a>
+      </div>
+      <div class="pendidikan-info">
+        <h3>GDSC Ubhara Jaya</h3>
+        <p>Full-Stack Web Development Bootcamp</p>
+        <span class="pendidikan-year">2025</span>
+        <a href="https://ubharajaya.ac.id/ukm-gdsc-ubhara-jaya-wadah-pengembangan-diri-mahasiswa-di-bidang-teknologi-google/" target="_blank" rel="noopener noreferrer" class="pendidikan-link">
+          Kunjungi Situs <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+    <!--
+    <div class="pendidikan-card">
+      <div class="pendidikan-image-wrapper">
+        <a href="https://www.revou.co/" target="_blank" rel="noopener noreferrer">
+          <img src="rvu.jpg" alt="RevoU" class="pendidikan-img">
+        </a>
+      </div>
+      <div class="pendidikan-info">
+        <h3>RevoU</h3>
+        <p>Data Analytics, Software Engineering, Digital Marketing</p>
+        <span class="pendidikan-year">2025</span>
+        <a href="https://www.revou.co/" target="_blank" rel="noopener noreferrer" class="pendidikan-link">
+          Kunjungi Situs <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+    -->
+    <div class="pendidikan-card">
+      <div class="pendidikan-image-wrapper">
+        <a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">
+          <img src="net.jpg" alt="Cisco Networking Academy" class="pendidikan-img">
+        </a>
+      </div>
+      <div class="pendidikan-info">
+        <h3>Cisco Networking Academy</h3>
+        <p>Cybersecurity, Advanced Routing, Endpoint Security, Networking & IT Essentials</p>
+        <span class="pendidikan-year">2024 - sekarang</span>
+        <a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer" class="pendidikan-link">
+          Kunjungi Situs <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+
+    </div> <div class="sertifikat-container">
+    <a href="https://drive.google.com/drive/folders/1a_TTHIDUo7Vl3gM83sm04rXRXlJtI450" target="_blank" rel="noopener noreferrer" class="btn-sertifikat">
+      <i class="fas fa-file-alt"></i> Lihat Sertifikat <i class="fas fa-external-link-alt"></i>
+    </a>
+
+  </div> </section>
+
+  <!-- 5. Pengalaman -->
+<section id="pengalaman">
+  <div class="section-title">💼 Pengalaman Kerja</div>
+  <div class="section-sub">Pernah bekerja pada perusahaan berikut</div>
+  
+  <div class="pengalaman-grid">
+    <!-- Card 1 - LIDIKTI -->
+    <div class="pengalaman-card">
+      <a href="https://asahi-gp.com/abi_e/" target="_blank" rel="noopener noreferrer" class="pengalaman-link">
+        <img src="abbi.png" alt="LIDIKTI" class="pengalaman-img">
+      </a>
+    </div>
+
+    <!-- Card 2 - LEMBAGA LATIHAN PENDIDIKAN TINGGI -->
+    <div class="pengalaman-card">
+      <a href="https://www.swiss-belhotel.com/hotels/swiss-belinn-cikarang?utm_source=affilired&utm_medium=cpa&utm_campaign=affilired_campaign&_affclk=adn%3A3817%3A%3ACj0KCQjw_7PRBhDcARIsAMjV7jm_Q3bcdnZRRTVOcI03GvMOagJ6X0YuikdCa5nsMP72CoBoI7A3LAkaAl2gEALw_wcB%3A8002y1&gad_source=1&p=base&c=search&lg=en-US" target="_blank" rel="noopener noreferrer" class="pengalaman-link">
+        <img src="sbc.jpg" alt="Lembaga Latihan Pendidikan Tinggi" class="pengalaman-img">
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+  <!-- 6. Blog -->
+  <section id="blog">
+    <div class="section-title">✍️ Blog & Artikel</div>
+    <div class="card-grid">
+      
+      <div class="card">
+        <i class="fab fa-css3"></i>
+        <h3>Node.js & Express: Panduan CRUD dan Solusi Error bagi Pemula</h3>
+        <p>Belajar membangun REST API dari nol hingga uji coba di Postman, lengkap dengan bedah 4 error paling umum yang sering bikin pusing pemula.</p>
+        <a href="https://irfanagung-web.github.io/tech-blog1/" target="_blank" rel="noopener noreferrer" class="read-more">
+        Baca selengkapnya →
+        </a>
+      </div>
+
+      <div class="card">
+        <i class="fab fa-dev"></i>
+        <h3>Tutorial React Native: Solusi Gagal Build untuk Pemula</h3>
+        <p>Panduan praktis mengatasi error SDK location dan konfigurasi Gradle saat pertama kali setup environment Android Studio.</p>
+        <a href="https://irfanagung-web.github.io/tech-blog2/" target="_blank" rel="noopener noreferrer" class="read-more">
+        Baca selengkapnya →
+        </a>
+      </div>
+
+       <div class="card">
+        <i class="fas fa-microchip"></i>
+        <h3>Eksplorasi Arsitektur Web E-Store: Proteksi Multi-User & Fitur Asinkron</h3>
+        <p>Studi kasus mendalam tentang cara mengintegrasikan database relasional MySQL dan PHP Session untuk proteksi multi-user (Admin & Customer), serta penerapan AJAX untuk sistem checkout instan tanpa page reload.</p>
+        <a href="https://irfanagung-web.github.io/tech-blog3/" target="_blank" rel="noopener noreferrer" class="read-more">
+        Baca selengkapnya →
+        </a>
+      </div>
+
+  <!-- KONTAK -->
+  </div> </section> <section id="kontak">
+    <div class="section-title">📬 Mari Terkoneksi</div>
+    <div class="section-sub">Hubungi saya!</div>
+    <div class="contact-card">
+      <p><i class="fas fa-envelope" style="color:#020202;"></i> <strong>Email:</strong> agungirfan57@gmail.com</p>
+      <p><i class="fab fa-linkedin"></i> <strong>LinkedIn:</strong> linkedin.com/in/irfan-agung-2727b537b/</p>
+      <p><i class="fab fa-github"></i> <strong>GitHub:</strong> IrfanAgung-web</p>
+      <p><i class="fab fa-instagram"></i> <strong>Instagram:</strong> @irfnagung_</p>
+      <p><i class="fab fa-whatsapp" style="color:#000000;"></i> <strong>WhatsApp:</strong> <a href="https://wa.me/6285284098550" target="_blank" rel="noopener noreferrer" class="whatsapp-link">0852-8409-8550</a></p>
+      <button id="copyEmailBtn" class="copy-btn"><i class="far fa-copy"></i> Salin Email</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-social">
+  <p style="font-weight: 500;"><!-- Tulisan tidak terbaca program --></p>
+  <div class="contact-links">
+    <!--   <a href="https://github.com/IrfanAgung-web" target="_blank" rel="noopener noreferrer" aria-label="github"><i class="fab fa-github"></i></a>  -->
+    <a href="https://www.linkedin.com/in/irfan-agung-2727b537b/" target="_blank" rel="noopener noreferrer" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://www.instagram.com/irfnagung_" target="_blank" rel="noopener noreferrer" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://wa.me/6285284098550" target="_blank" rel="noopener noreferrer" aria-label="whatsapp"><i class="fab fa-whatsapp"></i></a>
+    <!--   <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>   -->
+  </div>
+  <p style="margin-top: 1rem; font-size: 0.85rem;">© 2026 Irfan Agung Syaputra — Portofolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
